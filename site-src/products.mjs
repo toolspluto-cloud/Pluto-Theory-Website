@@ -177,6 +177,7 @@ export const PRODUCTS = [
     studio: "Need ad creative made? Our studio team produces campaign assets and shoots.",
     preview: "performance",
     faqs: [
+      ["What is performance marketing automation?", "It is a repeatable process that gathers your campaign data, runs routine checks for problems such as overspend, drops or broken tracking, and suggests next actions with reasons. You approve the decisions. It does not replace judgement about your business."],
       ["Will it spend my money?", "Only within limits you authorise, and only on plans that include making changes. Many teams start with reporting and recommendations."],
       ["Is ad spend included?", "No. Your advertising budget is always separate from the subscription."],
       ["When will this be available?", "It is in early access. Request a demo to see what it supports today."]
