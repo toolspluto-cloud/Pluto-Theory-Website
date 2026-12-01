@@ -55,7 +55,8 @@ export const PRODUCTS = [
     faqs: [
       ["Is this outbound lead generation?", "No. It captures and organises the enquiries you already receive. If you need prospect research or outreach, we scope that separately so you know exactly what is included."],
       ["Which enquiry sources are supported?", "We confirm the supported sources for your setup during the demo. Website forms and email inboxes are the usual starting point."],
-      ["Does it reply to people automatically?", "Only if you allow it. By default, first replies are drafted for a person to approve."]
+      ["Does it reply to people automatically?", "Only if you allow it. By default, first replies are drafted for a person to approve."],
+      ["How does AI lead follow-up work?", "AI lead follow-up means each new enquiry is captured, acknowledged, routed to an owner and given a next action, with follow-ups drafted for a person to review. Pluto Theory's lead generation automation does this for the enquiries you already receive, and you decide which messages may send on their own. It is in early access, and pricing is shared on a demo.\nRead the step-by-step guide: <a href=\"/blog/automate-lead-follow-up-with-ai\">How to automate lead follow-up with AI</a>."]
     ]
   },
   {
