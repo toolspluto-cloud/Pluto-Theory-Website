@@ -203,6 +203,7 @@ export const PRODUCTS = [
     studio: "Want people to run the outreach and build media relationships? Our studio PR team can take it on.",
     preview: "pr",
     faqs: [
+      ["What is PR workflow automation?", "It is the process side of PR, run with automation: watching selected sources for relevant opportunities, preparing story angles and pitch drafts from your verified facts, and tracking the next step for each one. Every pitch is approved by you before it goes anywhere. The automation is in early access."],
       ["Do you guarantee coverage?", "No. Journalists decide what they cover. We make sure good opportunities are spotted and well prepared."],
       ["Who sends the pitches?", "You, or our studio PR team if you add hands-on support. Nothing goes out without approval."],
       ["Is this the same as hiring a PR agency?", "It is the process part of PR, automated. The relationship part is people work, which our studio can add."]
