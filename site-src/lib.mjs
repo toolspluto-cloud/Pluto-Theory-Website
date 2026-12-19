@@ -3,11 +3,12 @@ import { PRODUCTS } from "./products.mjs";
 
 export const SITE = "https://www.plutotheory.com";
 export const EMAIL = "info@plutotheory.com";
-export const V = "13"; // bump to bust caches after CSS/JS changes
+export const V = "14"; // bump to bust caches after CSS/JS changes
 
 const s = (d, extra = "") => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}>${d}</svg>`;
 export const I = {
   phone: s('<path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/><path d="M15 4.5a5 5 0 0 1 4.5 4.5M15 8a1.6 1.6 0 0 1 1.1 1.1"/>'),
+  phello: '<svg viewBox="250 290 580 500" fill="currentColor" aria-hidden="true"><path d="M288 465 H298 A80 80 0 0 1 378 545 V592 A80 80 0 0 1 298 672 H288 Q258 672 258 642 V495 Q258 465 288 465 Z"/><path d="M454 390 H458 A95 95 0 0 1 553 485 V688 A95 95 0 0 1 458 783 H454 Q424 783 424 753 V420 Q424 390 454 390 Z"/><path d="M640 297 H642 A180 180 0 0 1 822 477 V540 A180 180 0 0 1 642 720 H640 Q600 720 600 680 V337 Q600 297 640 297 Z"/></svg>',
   ne: s('<path d="M7 17L17 7M8 7h9v9"/>'),
   arrow: s('<path d="M5 12h14M13 6l6 6-6 6"/>'),
   chev: s('<path d="M6 9l6 6 6-6"/>'),
@@ -86,7 +87,7 @@ export function layout({ path, title, description, body, dark = true, schema = [
   const url = SITE + (path === "/" ? "/" : path);
   const ld = [
     { "@type": "Organization", "@id": SITE + "/#organization", name: "Pluto Theory", url: SITE + "/", logo: SITE + "/assets/logo.png", email: EMAIL,
-      slogan: "Marketing in a click.", description: "Pluto Theory builds AI marketing automations and offers them through subscriptions, with a studio team for the work that needs people." },
+      slogan: "Marketing in a click.", brand: [{ "@type": "Brand", name: "phello", url: "https://www.phello.si/", logo: SITE + "/assets/phello-mark.svg", description: "Pluto Theory's AI voice agent for business phone lines." }], description: "Pluto Theory builds AI marketing automations and offers them through subscriptions, with a studio team for the work that needs people." },
     { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: "Pluto Theory", publisher: { "@id": SITE + "/#organization" } },
     { "@type": "WebPage", "@id": url + "#webpage", url, name: title, description, isPartOf: { "@id": SITE + "/#website" } },
     ...schema
@@ -186,9 +187,9 @@ export function productCard(p, i) {
     const host = new URL(p.external).hostname.replace(/^www\./, "");
     return `<a class="card card--ext" href="${p.external}" target="_blank" rel="noopener" data-goal="${p.goal}" data-reveal>
     <div class="ext-main">
-      <div class="card-top"><span class="card-ico">${I[p.icon]}</span>${statusPill(p.status)}</div>
-      <span class="num">${String(i + 1).padStart(2, "0")} · ${esc(p.kicker || "Product")}</span>
-      <h3>${p.name}</h3>
+      <div class="card-top"><span class="ext-brand"><span class="ext-mark">${I[p.icon]}</span><span class="ext-word">${esc(p.name)}</span></span>${statusPill(p.status)}</div>
+      <span class="num">${esc(p.kicker || "Product")}</span>
+      <h3 class="sr">${esc(p.name)}</h3>
       <p>${p.card}</p>
     </div>
     <div class="ext-side"><span class="ext-tag">${esc(p.tagline || "")}</span><span class="link">Visit ${host} ${I.ne}</span></div>

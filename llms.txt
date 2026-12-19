@@ -18,7 +18,7 @@
 - [Performance marketing](https://www.plutotheory.com/automations/performance-marketing): Bring campaign information, checks and next actions together.
 - [PR workflow](https://www.plutotheory.com/automations/pr): Find opportunities, prepare angles and track next steps.
 - [Websites & landing pages](https://www.plutotheory.com/automations/websites): Create and maintain useful pages, then connect their enquiries to the next step.
-- [phello](https://www.phello.si/): an AI voice agent for your business phone that answers, books and follows up on calls, day or night (early access, on its own website).
+- [phello](https://www.phello.si/): Pluto Theory's own AI voice agent for business phones. It answers, books and follows up on calls, day or night (early access, on its own website).
 - [All automations](https://www.plutotheory.com/automations)
 
 ## How it works and pricing

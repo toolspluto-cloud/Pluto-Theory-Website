@@ -689,6 +689,7 @@ page("about.html", {
       <p>Research has to be updated. Posts need a process. Enquiries need a response. Customers need a follow-up.</p>
       <p>Pluto Theory builds AI automations for that recurring work and makes them available through subscriptions. We package the process into products businesses can understand, connect and use.</p>
       <p>The aim is simple: more marketing capacity, less dependence on someone manually restarting the next task. Clear outputs. Visible controls. A useful place to begin.</p>
+      <p>We also build our own products. <a class="link" href="https://www.phello.si/" target="_blank" rel="noopener">phello</a> is our AI voice agent for business phones: it answers, books and follows up on calls, day or night.</p>
       <p>For the work that needs people, our studio is there too.</p>
     </div>
   </div>
