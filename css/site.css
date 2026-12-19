@@ -1286,3 +1286,17 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 700; letter-spacing: 
 .wa-msg.in { justify-self: start; background: #fff; border-top-left-radius: 4px; }
 .wa-msg.out { justify-self: end; background: #D9FDD3; border-top-right-radius: 4px; }
 .wa-msg small { display: block; margin-top: 4px; font-size: 11px; color: var(--muted); }
+
+/* ---------- External product card (phello): spans the grid's full row ---------- */
+.card--ext { grid-column: 1 / -1; min-height: 0; display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: end; background: var(--ink); color: #fff; box-shadow: none; }
+.card--ext::before { background: radial-gradient(420px circle at var(--mx) var(--my), rgba(136,48,214,.35), transparent 60%); opacity: .6; }
+.card--ext:hover { box-shadow: 0 0 0 1px var(--purple), 0 24px 50px -28px rgba(136,48,214,.7); }
+.card--ext .card-ico { background: var(--purple); color: #fff; box-shadow: none; }
+.card--ext .num, .card--ext p { color: var(--muted-dark); }
+.card--ext h3 { font-size: clamp(26px, 2.6vw, 36px); }
+.card--ext .st--early { background: rgba(164,91,255,.16); color: #D2B2FF; box-shadow: none; }
+.ext-side { display: grid; gap: 14px; justify-items: end; text-align: right; }
+.ext-tag { font: 700 clamp(22px, 2.2vw, 30px)/1.1 var(--display); letter-spacing: -0.03em; color: #fff; }
+.card--ext .link { color: #fff; margin: 0; padding: 0; }
+.card--ext:hover .card-ico { background: #fff; color: var(--purple); }
+@media (max-width: 960px) { .card--ext { grid-template-columns: 1fr; } .ext-side { justify-items: start; text-align: left; } }

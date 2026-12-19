@@ -3,10 +3,11 @@ import { PRODUCTS } from "./products.mjs";
 
 export const SITE = "https://www.plutotheory.com";
 export const EMAIL = "info@plutotheory.com";
-export const V = "12"; // bump to bust caches after CSS/JS changes
+export const V = "13"; // bump to bust caches after CSS/JS changes
 
 const s = (d, extra = "") => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${extra}>${d}</svg>`;
 export const I = {
+  phone: s('<path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/><path d="M15 4.5a5 5 0 0 1 4.5 4.5M15 8a1.6 1.6 0 0 1 1.1 1.1"/>'),
   ne: s('<path d="M7 17L17 7M8 7h9v9"/>'),
   arrow: s('<path d="M5 12h14M13 6l6 6-6 6"/>'),
   chev: s('<path d="M6 9l6 6 6-6"/>'),
@@ -67,7 +68,7 @@ export const statusPill = (st) => st === "live" ? `<span class="st st--done">Ava
 
 const nav = (path) => {
   const cur = (p) => (path === p || (p !== "/" && path.startsWith(p + "/")) ? ' aria-current="page"' : "");
-  const mega = PRODUCTS.map((p) => `<a href="/automations/${p.slug}"><span class="ico">${I[p.icon]}</span><b>${p.name}</b><small>${p.short}</small></a>`).join("");
+  const mega = PRODUCTS.map((p) => `<a href="${productHref(p)}"${extAttrs(p)}><span class="ico">${I[p.icon]}</span><b>${p.name}</b><small>${p.short}</small></a>`).join("");
   return `<nav class="nav" id="nav" aria-label="Main">
         <div class="nav-drop"><button type="button" aria-expanded="false" aria-controls="mega">Automations ${I.chev}</button>
           <div class="mega" id="mega">${mega}<div class="mega-foot"><span>Not sure where to start?</span><a href="/automations">See every automation →</a></div></div>
@@ -149,7 +150,7 @@ export function header(path, dark = true) {
 }
 
 export function footer() {
-  const autos = PRODUCTS.map((p) => `<a href="/automations/${p.slug}">${p.name}</a>`).join("");
+  const autos = PRODUCTS.map((p) => `<a href="${productHref(p)}"${extAttrs(p)}>${p.name}</a>`).join("");
   return `<footer class="site-footer" data-theme="dark">
     <div class="wrap">
       <div class="foot-top">
@@ -176,7 +177,23 @@ export function faq(items) {
   return `<div class="faq">${items.map(([q, a]) => `<details data-reveal><summary>${q}<i aria-hidden="true"></i></summary><div class="ans">${a.split("\n").map((p) => `<p>${p}</p>`).join("")}</div></details>`).join("")}</div>`;
 }
 
+// A product with `external` lives on its own website: link there (new tab) instead of /automations/<slug>.
+export const productHref = (p) => p.external || `/automations/${p.slug}`;
+export const extAttrs = (p) => (p.external ? ' target="_blank" rel="noopener"' : "");
+
 export function productCard(p, i) {
+  if (p.external) {
+    const host = new URL(p.external).hostname.replace(/^www\./, "");
+    return `<a class="card card--ext" href="${p.external}" target="_blank" rel="noopener" data-goal="${p.goal}" data-reveal>
+    <div class="ext-main">
+      <div class="card-top"><span class="card-ico">${I[p.icon]}</span>${statusPill(p.status)}</div>
+      <span class="num">${String(i + 1).padStart(2, "0")} · ${esc(p.kicker || "Product")}</span>
+      <h3>${p.name}</h3>
+      <p>${p.card}</p>
+    </div>
+    <div class="ext-side"><span class="ext-tag">${esc(p.tagline || "")}</span><span class="link">Visit ${host} ${I.ne}</span></div>
+  </a>`;
+  }
   return `<a class="card${p.feature ? " is-feature" : ""}" href="/automations/${p.slug}" data-goal="${p.goal}" data-reveal style="--d:${i % 4}">
     <div class="card-top"><span class="card-ico">${I[p.icon]}</span>${statusPill(p.status)}</div>
     <span class="num">${String(i + 1).padStart(2, "0")}</span>

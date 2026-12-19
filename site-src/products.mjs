@@ -234,3 +234,13 @@ export const PRODUCTS = [
     ]
   }
 ];
+
+// Products with their own website: shown in the catalogue, menu and footer, linking out instead of to a page here.
+PRODUCTS.push({
+  slug: "phello", name: "phello", icon: "phone", goal: "enquiries", status: "early", feature: false,
+  external: "https://www.phello.si/",
+  kicker: "AI voice agent",
+  tagline: "From hello to booked.",
+  short: "An AI voice agent for your business phone.",
+  card: "An AI voice agent for your business phone. It answers, books and follows up on calls, day or night, and hands over to your team with notes when a call needs a person."
+});

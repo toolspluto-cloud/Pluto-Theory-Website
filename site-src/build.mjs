@@ -441,8 +441,8 @@ const PREVIEWS = {
     <div class="q-row"><div><b>Handed to your team</b><small>Quotes always go to a person</small></div><span class="st st--review">Needs a person</span></div>`
 };
 
-for (const p of PRODUCTS) {
-  const related = PRODUCTS.filter((x) => x !== p).sort((a, b) => (b.goal === p.goal) - (a.goal === p.goal) || b.feature - a.feature).slice(0, 3);
+for (const p of PRODUCTS.filter((x) => !x.external)) {
+  const related = PRODUCTS.filter((x) => x !== p && !x.external).sort((a, b) => (b.goal === p.goal) - (a.goal === p.goal) || b.feature - a.feature).slice(0, 3);
   const body = `
 <section class="phero">
   <div class="wrap phero-grid">
@@ -602,7 +602,7 @@ page("demos.html", {
 <section class="section--tight">
   <div class="wrap">
     <div class="head"><span class="eyebrow" data-reveal>Pick a demo</span><h2 class="h-md words" data-in>${words("Which automation would you like to see?")}</h2></div>
-    <div class="cards cards--3">${PRODUCTS.map((p, i) => `<a class="card" href="/contact?interest=${p.slug}" data-reveal style="--d:${i % 4}"><div class="card-top"><span class="card-ico">${I[p.icon]}</span>${statusPill(p.status)}</div><h3>${p.name}</h3><p>${p.card}</p><span class="link">Request this demo ${I.ne}</span></a>`).join("")}</div>
+    <div class="cards cards--3">${PRODUCTS.map((p, i) => p.external ? productCard(p, i) : `<a class="card" href="/contact?interest=${p.slug}" data-reveal style="--d:${i % 4}"><div class="card-top"><span class="card-ico">${I[p.icon]}</span>${statusPill(p.status)}</div><h3>${p.name}</h3><p>${p.card}</p><span class="link">Request this demo ${I.ne}</span></a>`).join("")}</div>
   </div>
 </section>
 ${cta()}`
