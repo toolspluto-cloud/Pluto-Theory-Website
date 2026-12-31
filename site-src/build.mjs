@@ -502,7 +502,13 @@ for (const p of PRODUCTS.filter((x) => !x.external)) {
 ${cta({ h: `See ${p.name.replace(/ automation$/, "")} working.`, p: "A short demo shows what it does today, what it needs from you and what is still being built. No pressure, no slides.", primary: [`/contact?interest=${p.slug}`, "Request a demo"], secondary: ["/pricing", "How pricing works"] })}`;
   page(`automations/${p.slug}.html`, {
     path: `/automations/${p.slug}`, title: p.title, description: p.desc, dark: false, body,
-    schema: [{ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Automations", item: SITE + "/automations" }, { "@type": "ListItem", position: 3, name: p.name, item: `${SITE}/automations/${p.slug}` }] }]
+    schema: [{ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Automations", item: SITE + "/automations" }, { "@type": "ListItem", position: 3, name: p.name, item: `${SITE}/automations/${p.slug}` }] },
+      // Service + FAQPage from the page's own text, so search and AI answer engines can read what it is and quote the answers
+      { "@type": "Service", "@id": `${SITE}/automations/${p.slug}#service`, name: p.name, serviceType: p.eyebrow, description: p.desc, url: `${SITE}/automations/${p.slug}`,
+        provider: { "@id": SITE + "/#organization" }, areaServed: ["India", "Worldwide"], category: "AI marketing automation",
+        offers: { "@type": "Offer", availability: "https://schema.org/PreOrder", description: "Early access on subscription; pricing shared on a demo call." } },
+      { "@type": "FAQPage", "@id": `${SITE}/automations/${p.slug}#faq`, mainEntity: [...p.faqs, ["How much does it cost?", "It is in early access. We share pricing on your demo, along with the included work, usage limits, setup and any extra charges."]]
+        .map(([q, a]) => ({ "@type": "Question", name: String(q).replace(/<[^>]+>/g, ""), acceptedAnswer: { "@type": "Answer", text: String(a).replace(/<[^>]+>/g, "") } })) }]
   });
 }
 

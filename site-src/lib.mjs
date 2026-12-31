@@ -87,7 +87,10 @@ export function layout({ path, title, description, body, dark = true, schema = [
   const url = SITE + (path === "/" ? "/" : path);
   const ld = [
     { "@type": "Organization", "@id": SITE + "/#organization", name: "Pluto Theory", url: SITE + "/", logo: SITE + "/assets/logo.png", email: EMAIL,
-      slogan: "Marketing in a click.", brand: [{ "@type": "Brand", name: "phello", url: "https://www.phello.si/", logo: SITE + "/assets/phello-mark.svg", description: "Pluto Theory's AI voice agent for business phone lines." }], description: "Pluto Theory builds AI marketing automations and offers them through subscriptions, with a studio team for the work that needs people." },
+      slogan: "Marketing in a click.", address: { "@type": "PostalAddress", addressLocality: "Hyderabad", addressRegion: "Telangana", addressCountry: "IN" }, areaServed: ["India", "Worldwide"],
+      founder: [{ "@type": "Person", name: "Arjun", jobTitle: "Co-founder" }, { "@type": "Person", name: "Swaroop", jobTitle: "Co-founder" }],
+      knowsAbout: ["AI marketing automation", "SEO automation", "Lead generation", "CRM automation", "WhatsApp automation", "LinkedIn content", "Performance marketing", "Public relations", "Branding", "AI voice agents"],
+      contactPoint: { "@type": "ContactPoint", contactType: "sales", email: EMAIL, areaServed: ["IN", "Worldwide"], availableLanguage: ["English"] }, brand: [{ "@type": "Brand", name: "phello", url: "https://www.phello.si/", logo: SITE + "/assets/phello-mark.svg", description: "Pluto Theory's AI voice agent for business phone lines." }], description: "Pluto Theory builds AI marketing automations and offers them through subscriptions, with a studio team for the work that needs people." },
     { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: "Pluto Theory", publisher: { "@id": SITE + "/#organization" } },
     { "@type": "WebPage", "@id": url + "#webpage", url, name: title, description, isPartOf: { "@id": SITE + "/#website" } },
     ...schema

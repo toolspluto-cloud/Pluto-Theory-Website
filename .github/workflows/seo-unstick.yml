@@ -1,0 +1,32 @@
+# Keeps the SEO agent from jamming. Every day before the blog writer runs (09:00 India time), any claude/seo-*
+# pull request that has been open more than 36 hours is closed with a comment: it is a draft, it conflicts with main,
+# or a check failed, so it will never auto-publish. The agents skip a day while one of their pull requests is open,
+# so a single stuck pull request used to stop all blog posts (2026-11-25 to 2026-12-31).
+name: SEO agent unstick
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # 03:30 UTC = 09:00 IST, before the 10:00 blog writer
+  workflow_dispatch:
+
+permissions:
+  pull-requests: write
+  contents: write
+
+jobs:
+  unstick:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Close stuck agent pull requests
+        run: |
+          cutoff=$(date -u -d '36 hours ago' +%s)
+          gh pr list --state open --limit 50 --json number,headRefName,createdAt,isDraft,mergeable \
+            --jq '.[] | select(.headRefName | startswith("claude/seo-")) | "\(.number) \(.createdAt) \(.isDraft) \(.mergeable) \(.headRefName)"' |
+          while read -r num created draft mergeable branch; do
+            if [ "$(date -u -d "$created" +%s)" -gt "$cutoff" ]; then echo "#$num is recent, leaving it"; continue; fi
+            gh pr close "$num" --delete-branch --comment "Closed automatically: open for more than 36 hours without publishing (draft: $draft, mergeable: $mergeable). The SEO agent skips its run while one of its pull requests is open, so stuck ones are cleared daily. The content is still in this pull request if anyone wants it."
+            echo "closed #$num ($branch)"
+          done

@@ -57,4 +57,6 @@ Make **one** focused, measurable change per run. Small and right beats big and r
   `status` in `site-src/products.mjs` (a person decides when an automation is available).
 - Don't touch the contact form, `js/site.js`, `js/characters.js`, analytics, `vercel.json` or the `tools/` checks.
 - No keyword stuffing, hidden text, doorway pages or fake reviews/schema. Write for people first.
-- If there's nothing worth changing today, change nothing: log `no change - <reason>` and open no pull request.
+- If the report gives nothing worth changing today, take the first unticked item in `tools/seo-agent/backlog.md` instead,
+  do it, and tick it (`- [x] ... (YYYY-MM-DD)`) in the same pull request. Log `no change - <reason>` only when the
+  backlog is empty too.

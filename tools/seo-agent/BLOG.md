@@ -31,6 +31,9 @@ Pluto Theory has no published case studies. Explain how things work, with clearl
    If it overlaps an existing post in `blog/`, skip it (tick it with "skipped: covered by ...") and take the next.
 2. Research it on the web (search, then read the best 3-6 pages). Note facts, price ranges and sources with the month
    you checked them. Look at what the top results cover so this post covers more, more clearly.
+   If reading pages is blocked (WebFetch or curl refused by the network), web search results are enough: use only what
+   the search results themselves state, name the source in plain words ("a guide from HubSpot"), and leave out any
+   number you could not see. This is normal, not a reason to stop or to open a draft.
 3. Write `blog/<slug>.html`. Copy the structure of `blog/ai-automation-agency-india.html` exactly: the same
    `<head>` (title, description, canonical, og/twitter tags, icons, fonts, stylesheet), the same JSON-LD `@graph`
    (organization, website, WebPage, BreadcrumbList, BlogPosting with today's `datePublished`/`dateModified`, FAQPage
@@ -81,5 +84,7 @@ Pluto Theory has no published case studies. Explain how things work, with clearl
 - Don't change `css/`, `js/`, scripts, `site-src/`, other pages' design, or any file outside `blog/`,
   `blog.html`, `index.html` (only through `node site-src/build.mjs`), `llms.txt`, `sitemap.xml` and
   `tools/seo-agent/`, except the single link added to one older post.
-- One post per run. If anything blocks you (research turns up nothing solid, checks won't pass), open the pull request
-  anyway as a draft with the problem stated, and log it.
+- One post per run. Never open the pull request as a draft: a draft is never published and blocks later runs.
+  If the topic has nothing you can source, tick it as "skipped: no sources" in topics.md and write the next topic.
+  If the checks won't pass after fixing what they report, open no pull request: log the reason in log.md on a
+  claude/seo-blog-log-<date> branch with a pull request, so the next run starts clean.
