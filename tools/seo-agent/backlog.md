@@ -3,7 +3,7 @@
 The improver does the first unticked item on days when the weekly Google report gives it nothing to act on.
 One item per run. Never invent facts about Pluto Theory: use only what the site already says. Add items freely.
 
-- [ ] /automations/whatsapp: add a short "WhatsApp automation for businesses in India" answer paragraph near the top (what it does, who it is for, early access), using only the page's own facts
+- [x] /automations/whatsapp: add a short "WhatsApp automation for businesses in India" answer paragraph near the top (what it does, who it is for, early access), using only the page's own facts (2026-12-31)
 - [ ] /automations/lead-generation: link to /blog/automate-lead-follow-up-with-ai from the page body where follow-up is mentioned
 - [ ] /automations/crm: link to /blog/crm-for-small-business-india from the page body
 - [ ] /automations/linkedin: link to /blog/linkedin-automation-rules and /blog/linkedin-content-plan-for-founders from the page body

@@ -93,7 +93,7 @@ export const PRODUCTS = [
     desc: "WhatsApp automation on subscription: answer common questions, capture enquiries, send approved reminders and follow-ups, and hand chats to your team when needed.",
     eyebrow: "WhatsApp automation",
     h1: "Keep your WhatsApp conversations moving.",
-    sub: "Answer the questions you get every day, capture enquiries into your lead process and send timely follow-ups, with your team stepping in whenever a chat needs a person.",
+    sub: "WhatsApp automation for businesses in India and worldwide. It answers the questions you get every day, captures enquiries into your lead process and sends approved reminders and follow-ups on Meta's WhatsApp Business Platform, with your team stepping in whenever a chat needs a person. It is in early access, and pricing is shared on a demo.",
     problem: "Customers message you on WhatsApp because it is fast. Then the same five questions arrive all day, replies wait until someone is free, and the enquiry never makes it into your CRM.",
     connect: ["A WhatsApp Business Platform number (we help you set it up through Meta)", "Your common questions and approved answers", "The message templates you want for reminders and follow-ups", "Where enquiries should go next: your CRM or our lead automation"],
     receive: ["Instant replies to common questions, in your tone", "Enquiries captured with the details you need", "Reminders and follow-ups sent at the right time", "A clear hand-off to your team, with the conversation so far"],
