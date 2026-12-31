@@ -16,7 +16,7 @@ come first; studio topics (brand, photography, PR by people) follow.
 - [x] A simple CRM setup for a small sales team: stages, owners and follow-ups | crm for small business india -> /blog/crm-for-small-business-india
 - [x] LinkedIn automation: what LinkedIn allows, and what gets accounts restricted | linkedin automation rules -> /blog/linkedin-automation-rules
 - [x] How founders can plan a month of LinkedIn posts from their own expertise | linkedin content plan for founders -> /blog/linkedin-content-plan-for-founders
-- [ ] Lead capture vs lead generation: what your business actually needs | lead capture vs lead generation
+- [x] Lead capture vs lead generation: what your business actually needs | lead capture vs lead generation -> /blog/lead-capture-vs-lead-generation
 - [ ] A weekly Google and Meta ads check: what to look at in 20 minutes | weekly ppc report checklist
 - [ ] Landing pages that turn ad clicks into enquiries (and where the enquiry goes next) | landing page for lead generation
 - [ ] An Instagram content workflow for small brands: plan, caption, review, schedule | instagram content workflow for business
