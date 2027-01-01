@@ -17,7 +17,7 @@ come first; studio topics (brand, photography, PR by people) follow.
 - [x] LinkedIn automation: what LinkedIn allows, and what gets accounts restricted | linkedin automation rules -> /blog/linkedin-automation-rules
 - [x] How founders can plan a month of LinkedIn posts from their own expertise | linkedin content plan for founders -> /blog/linkedin-content-plan-for-founders
 - [x] Lead capture vs lead generation: what your business actually needs | lead capture vs lead generation -> /blog/lead-capture-vs-lead-generation
-- [ ] A weekly Google and Meta ads check: what to look at in 20 minutes | weekly ppc report checklist
+- [x] A weekly Google and Meta ads check: what to look at in 30 minutes | weekly ppc report checklist -> /blog/weekly-google-meta-ads-check
 - [ ] Landing pages that turn ad clicks into enquiries (and where the enquiry goes next) | landing page for lead generation
 - [ ] An Instagram content workflow for small brands: plan, caption, review, schedule | instagram content workflow for business
 - [ ] How to get your startup featured in Indian media (a PR guide for founders) | startup pr india

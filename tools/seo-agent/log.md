@@ -58,3 +58,4 @@ One line per run, newest at the bottom.
 2026-12-31 blog: /blog/linkedin-content-plan-for-founders - rescued from PR #22 (stuck as a draft since 2026-11-25) - target: linkedin content plan for founders
 2026-12-31 blog: /blog/lead-capture-vs-lead-generation - "Lead capture vs lead generation: what your business actually needs" - target: lead capture vs lead generation
 2026-12-31 improve: /automations/whatsapp - opening paragraph now states plainly what the WhatsApp automation is, who it is for (India and worldwide), the Meta platform it uses, early access and pricing on a demo - why: no report data to act on (latest report 2026-12-28, nothing at position 8-20 untouched), so first backlog item
+2027-01-01 blog: /blog/weekly-google-meta-ads-check - "A weekly Google and Meta ads check: what to look at in 30 minutes" - target: weekly ppc report checklist
