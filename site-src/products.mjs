@@ -48,7 +48,7 @@ export const PRODUCTS = [
     receive: ["One clean record per enquiry, with duplicates merged", "Source, details and qualification answers in one place", "An owner and a next action on every enquiry", "A summary of new enquiries by source"],
     control: ["Which sources are connected", "Which follow-up actions are permitted", "What needs a person before anything is sent"],
     steps: [["Capture", "Enquiries from supported sources land in one place as clean records."], ["Qualify & route", "Agreed details are collected and each enquiry is assigned to the right owner."], ["Next step", "A permitted next action is triggered or prepared for review."]],
-    includes: ["Capture from supported forms and inboxes", "Deduplication of repeat enquiries", "Qualification details you define", "Routing to the right owner", "Drafted first replies for review", "Hand-off to your CRM or workspace"],
+    includes: ["Capture from supported forms and inboxes", "Deduplication of repeat enquiries", "Qualification details you define", "Routing to the right owner", "Drafted first replies for review (see <a class=\"link\" href=\"/blog/automate-lead-follow-up-with-ai\">how to automate lead follow-up with AI</a>)", "Hand-off to your CRM or workspace"],
     limits: ["This product handles inbound enquiries. Prospect research and outbound outreach are separate and defined case by case.", "We do not sell scraped contact lists or promise a volume of ready-to-buy customers.", "Supported sources are listed during your demo. New sources are added as they are tested."],
     studio: "Need a landing page or a campaign to bring in the enquiries? Our studio and website automation can help.",
     preview: "lead",
