@@ -33,6 +33,7 @@
 
 ## Guides
 
+- [A weekly Google and Meta ads check: what to look at in 30 minutes](https://www.plutotheory.com/blog/weekly-google-meta-ads-check): A 30-minute weekly checklist for Google Ads and Meta Ads: conversion tracking, search terms, budget pacing, creative fatigue signals and how to log decisions.
 - [Lead capture vs lead generation: what your business actually needs](https://www.plutotheory.com/blog/lead-capture-vs-lead-generation): What separates lead generation from lead capture, where each breaks, a 15-minute diagnosis, what a capture process needs and how many form fields to ask for.
 - [How founders can plan a month of LinkedIn posts from their own expertise](https://www.plutotheory.com/blog/linkedin-content-plan-for-founders): How to choose three to five content pillars, set a realistic posting rhythm, find material in your own week and review a month of LinkedIn posts, with a four-week template.
 - [LinkedIn automation rules: what LinkedIn allows, and what gets accounts restricted](https://www.plutotheory.com/blog/linkedin-automation-rules): What LinkedIn's help pages say about bots, scrapers and browser extensions, why accounts get restricted, and which parts of a LinkedIn content process you can safely automate.
