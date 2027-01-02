@@ -73,7 +73,7 @@ export const PRODUCTS = [
     receive: ["Up-to-date records with source, stage and owner", "Overdue follow-ups flagged before they go cold", "Relevant follow-up messages drafted for review", "Relationship history where the connection supports it"],
     control: ["The actions the automation may take", "The points that need a person's review", "How often and through which channels people are contacted"],
     steps: [["Capture & organise", "Bring supported enquiries into a clear record."], ["Assign the next action", "Keep stage, owner and follow-up visible."], ["Review & keep moving", "Use agreed rules for permitted actions."]],
-    includes: ["Record updates from supported sources", "Owner assignment and stage maintenance", "Overdue follow-up detection", "Drafted follow-ups that match the conversation", "A daily view of who needs attention", "Exception handling when something does not fit the rules"],
+    includes: ["Record updates from supported sources", "Owner assignment and stage maintenance (see <a class=\"link\" href=\"/blog/crm-for-small-business-india\">choosing a CRM for a small business in India</a>)", "Overdue follow-up detection", "Drafted follow-ups that match the conversation", "A daily view of who needs attention", "Exception handling when something does not fit the rules"],
     limits: ["Staying in touch means relevant contact at sensible times, not constant messaging.", "We do not claim no lead can ever be missed. We make the gaps visible.", "Which CRMs are supported is confirmed during your demo."],
     studio: "Need help writing your follow-up sequences or shaping your sales message? Our studio team can help.",
     preview: "crm",

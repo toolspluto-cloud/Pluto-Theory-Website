@@ -5,7 +5,7 @@ One item per run. Never invent facts about Pluto Theory: use only what the site 
 
 - [x] /automations/whatsapp: add a short "WhatsApp automation for businesses in India" answer paragraph near the top (what it does, who it is for, early access), using only the page's own facts (2026-12-31)
 - [x] /automations/lead-generation: link to /blog/automate-lead-follow-up-with-ai from the page body where follow-up is mentioned (2027-01-01)
-- [ ] /automations/crm: link to /blog/crm-for-small-business-india from the page body
+- [x] /automations/crm: link to /blog/crm-for-small-business-india from the page body (2027-01-02)
 - [ ] /automations/linkedin: link to /blog/linkedin-automation-rules and /blog/linkedin-content-plan-for-founders from the page body
 - [ ] /automations/seo: link to /blog/seo-automation-what-to-automate from the page body
 - [ ] /automations: add one plain paragraph that answers "What is AI marketing automation?" in 2-3 sentences, for AI answers to quote
